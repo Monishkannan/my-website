@@ -1,0 +1,13 @@
+name: Deploy my website
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Done!
+        run: echo "Your website code was pushed successfully!"
